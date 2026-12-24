@@ -1,0 +1,157 @@
+{
+    "animations": [
+        {
+            "anim": "cheer",
+            "name": "Boyfriend YEAH cheer",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -132.81,
+                -83.44
+            ],
+            "indices": []
+        },
+        {
+            "anim": "hey",
+            "name": "BF HEY!!",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -153.75,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "idle",
+            "name": "BF idle dance",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -153.44,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "scared",
+            "name": "BF idle shaking",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -153.75,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singDOWN",
+            "name": "BF NOTE DOWN",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -191.25,
+                -72.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singDOWNmiss",
+            "name": "BF NOTE DOWN MISS",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -190.94,
+                -72.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singLEFT",
+            "name": "BF NOTE LEFT",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -154.06,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singLEFTmiss",
+            "name": "BF NOTE LEFT MISS",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -154.38,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singRIGHT",
+            "name": "BF NOTE RIGHT",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -153.44,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singRIGHTmiss",
+            "name": "BF NOTE RIGHT MISS",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -153.44,
+                -92.5
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singUP",
+            "name": "BF NOTE UP",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -191.88,
+                -59.06
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singUPmiss",
+            "name": "BF NOTE UP MISS",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                -191.88,
+                -59.69
+            ],
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/bf",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "bf",
+    "flip_x": true,
+    "healthbar_colors": [
+        49,
+        176,
+        209
+    ],
+    "camera_position": [
+        -190,
+        -525
+    ],
+    "sing_duration": 4,
+    "scale": 10.24,
+    "_editor_isPlayer": true
+}

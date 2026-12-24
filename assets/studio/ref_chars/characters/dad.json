@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "anim": "idle",
+            "name": "Dad idle dance",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singDOWN",
+            "name": "Dad Sing Note DOWN",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                79.2,
+                92.8
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singRIGHT",
+            "name": "Dad Sing Note LEFT",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                78.4,
+                96.4
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singLEFT",
+            "name": "dad sing note right",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                86.8,
+                100.8
+            ],
+            "indices": []
+        },
+        {
+            "anim": "singUP",
+            "name": "Dad Sing note UP",
+            "fps": 24,
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/dad",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "dad",
+    "flip_x": false,
+    "healthbar_colors": [
+        175,
+        102,
+        206
+    ],
+    "camera_position": [
+        -1350,
+        -1250
+    ],
+    "sing_duration": 6.1,
+    "scale": 6.25,
+    "_editor_isPlayer": false
+}
