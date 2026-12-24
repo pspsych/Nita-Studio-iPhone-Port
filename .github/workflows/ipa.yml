@@ -6,13 +6,19 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      mac:
+        description: Mac to use
+        type: choice
+        default: macos-15
+        options: [macos-15, macos-26, macos-15-intel, macos-26-intel]
 
 permissions:
   contents: write
 
 jobs:
   ipa:
-    runs-on: macos-26
+    runs-on: ${{ inputs.mac || 'macos-15' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
