@@ -1,0 +1,48 @@
+name: Build IPA
+
+on:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cached FFmpeg
+        id: ff
+        uses: actions/cache@v4
+        with:
+          path: build/ffmpeg-ios/out
+          key: ffmpeg-ios-${{ hashFiles('build-ffmpeg.sh') }}
+
+      - name: Xcode version
+        run: xcodebuild -version
+
+      - name: Build FFmpeg
+        run: bash build-ffmpeg.sh
+
+      - name: Build the app
+        env: { BUILD_NUMBER: '${{ github.run_number }}' }
+        run: bash build-ios.sh
+
+      - uses: actions/upload-artifact@v4
+        with: { name: NitaStudio-iOS, path: salida/NitaStudio-iOS.ipa }
+
+      - name: Build logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: logs, path: 'build/ffmpeg-ios/*.log' }
+
+      - name: Publish release (tags starting with v)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "$GITHUB_REF_NAME" salida/NitaStudio-iOS.ipa --title "Nita Studio iOS Port $GITHUB_REF_NAME" --generate-notes
